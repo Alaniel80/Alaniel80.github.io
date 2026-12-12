@@ -54,6 +54,30 @@ body {
     color: var(--antique-violet);
 }
 
+/*Basket Top Menu*/
+.basket-link {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: var(--deep-plum);
+    font-family: "Lora", Georgia, serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.basket-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.basket-link:hover {
+    color: var(--antique-violet);
+}
+
 /* Hero Section */
 .hero {
     text-align: center;
@@ -265,7 +289,6 @@ body {
 .custom-creations {
     text-align: center;
     padding: 50px 25px;
-
     background-color: var(--warm-cream);
     border-top: 1px solid var(--dusty-lavender);
     border-bottom: 1px solid var(--dusty-lavender);
@@ -280,7 +303,6 @@ body {
 .custom-creations p {
     max-width: 650px;
     margin: 0 auto 25px;
-
     font-size: 16px;
     line-height: 1.8;
 }
