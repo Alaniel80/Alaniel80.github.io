@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Orders | Yarnful Friends</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Great+Vibes|Lora:400,400i,700,700i&display=swap"rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+    <!-- Header -->
+    <header class="site-header">
+
+        <a class="logo-name" href="index.html">Yarnful Friends</a>
+
+        <nav class="main-nav">
+        <a href="index.html">HOME</a>
+        <a href="shop.html">SHOP</a>
+        <a href="about.html">ABOUT</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+<body>
+
+    <main>
+
+        <!-- Custom Orders Introduction -->
+        <section class="custom-order-header">
+
+            <h1>Custom Orders</h1>
+
+            <p>Have something special in mind? Tell us about the crochet creation you are imagining, and we can begin with your ideas.</p>
+
+        </section>
+
+        <!-- Custom Order Form -->
+        <section class="custom-order-form">
+
+            <form>
+
+                <h2>About You</h2>
+
+                <div class="form-row">
+
+                    <div class="form-field">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                </div>
+
+                <h2>Shipping Location</h2>
+
+                <div class="form-row shipping-row">
+
+                    <div class="form-field">
+                        <label for="city">Town / City *</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="state">State *</label>
+                        <input type="text" id="state" name="state" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="zip">ZIP Code *</label>
+                        <input type="text" id="zip" name="zip" required>
+                    </div>
+
+                </div>
+
+                <h2>What Would You Like?</h2>
+
+                <div class="form-field">
+                    <label for="creation-type">Type of Creation *</label>
+
+                    <select id="creation-type" name="creation-type" required>
+                        <option value="">Select one</option>
+                        <option>Crochet Toy</option>
+                        <option>Holiday Decoration</option>
+                        <option>Flowers</option>
+                        <option>Doll or Character</option>
+                        <option>Newborn Wearable</option>
+                        <option>Adult Wearable</option>
+                        <option>Something Else</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-field">
+                        <label for="color">Preferred Color</label>
+                        <input type="text" id="color" name="color">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="size">Size</label>
+                        <input type="text" id="size" name="size">
+                    </div>
+
+                </div>
+
+                <div class="form-field">
+                    <label for="idea">Describe Your Idea *</label>
+
+                    <textarea id="idea"
+                              name="idea"
+                              rows="6"
+                              required></textarea>
+
+                    <small>You do not need to use crochet terminology. Simply describe what you have in mind.</small>
+                </div>
+
+                <h2>Timing & Details</h2>
+
+                <div class="form-field">
+                    <label for="needed-by">Needed By</label>
+                    <input type="date" id="needed-by" name="needed-by">
+                </div>
+
+                <p class="form-notice">Submitting this form is a request, not a purchase. Final design details, availability, timing, and price will be confirmed before the custom order proceeds.</p>
+
+                <button type="submit" class="primary-button">SUBMIT CUSTOM REQUEST</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

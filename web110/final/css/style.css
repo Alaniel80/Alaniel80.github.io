@@ -260,3 +260,147 @@ body {
 .product-actions button:hover {
     background-color: var(--antique-violet);
 }
+
+/* Custom Creations */
+.custom-creations {
+    text-align: center;
+    padding: 50px 25px;
+
+    background-color: var(--warm-cream);
+    border-top: 1px solid var(--dusty-lavender);
+    border-bottom: 1px solid var(--dusty-lavender);
+}
+
+.custom-creations h2 {
+    color: var(--deep-plum);
+    font-size: 30px;
+    margin: 5px 0 15px;
+}
+
+.custom-creations p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/*CUSTOM ORDERS PAGE*/
+
+/* Page Introduction */
+.custom-order-header {
+    text-align: center;
+    padding: 45px 25px 30px;
+}
+
+.custom-order-header h1 {
+    color: var(--deep-sage);
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.custom-order-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--antique-brown);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Form Area */
+.custom-order-form {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 25px 55px;
+}
+
+.custom-order-form form {
+    background-color: var(--warm-cream);
+    border: 1px solid var(--dusty-lavender);
+    padding: 35px;
+}
+
+/* Form Section Headings */
+.custom-order-form h2 {
+    color: var(--deep-plum);
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--dusty-lavender);
+}
+
+.custom-order-form h2:first-child {
+    margin-top: 0;
+}
+
+/* Two-column Fields */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-field {
+    flex: 1;
+}
+
+/* Individual Fields */
+.form-field {
+    margin-bottom: 18px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--deep-plum);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Inputs */
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    background-color: var(--old-parchment);
+    border: 1px solid var(--dusty-lavender);
+    color: var(--antique-brown);
+    font-family: "Lora", Georgia, serif;
+    font-size: 14px;
+}
+
+/* Active Form Field */
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: var(--antique-violet);
+    box-shadow: 0 0 0 2px rgba(118, 87, 130, 0.15);
+}
+
+/* Text Areas */
+.form-field textarea {
+    resize: vertical;
+}
+
+/* Small Help Text */
+.form-field small {
+    display: block;
+    margin-top: 6px;
+    color: var(--antique-brown);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Request Notice */
+.form-notice {
+    margin: 25px 0;
+    padding: 15px;
+    background-color: var(--old-parchment);
+    border-left: 3px solid var(--antique-violet);
+    color: var(--antique-brown);
+    font-size: 13px;
+    line-height: 1.6;
+}
